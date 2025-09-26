@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "case-anxiety",
+      "description": "A person looking thoughtfully out a window, suggesting contemplation and anxiety.",
+      "imageUrl": "https://images.unsplash.com/photo-1530071698688-1e4c30e1ea52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjB0aGlua2luZ3xlbnwwfHx8fDE3NTg4MzgwMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person thinking"
+    },
+    {
+      "id": "case-depression",
+      "description": "A person sitting alone on a bench, conveying a sense of loneliness and depression.",
+      "imageUrl": "https://images.unsplash.com/photo-1665817301845-44ef4670b92c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzYWQlMjBwZXJzb258ZW58MHx8fHwxNzU4ODQyMzEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sad person"
+    },
+    {
+      "id": "case-ptsd",
+      "description": "A silhouette of a soldier against a sunset, representing themes of trauma and memory.",
+      "imageUrl": "https://images.unsplash.com/photo-1647971719807-42072246224d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2xkaWVyJTIwc2lsaG91ZXR0ZXxlbnwwfHx8fDE3NTg3NjYzNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soldier silhouette"
+    },
+    {
+      "id": "case-ocd",
+      "description": "Hands meticulously washing, hinting at compulsive behaviors.",
+      "imageUrl": "https://images.unsplash.com/photo-1574482620811-1aa16ffe3c82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3YXNoaW5nJTIwaGFuZHN8ZW58MHx8fHwxNzU4ODQyOTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "washing hands"
+    },
+    {
+      "id": "case-bipolar",
+      "description": "A dramatic sky with both sun and storm clouds, symbolizing mood swings.",
+      "imageUrl": "https://images.unsplash.com/photo-1536244636800-a3f74db0f3cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkcmFtYXRpYyUyMHNreXxlbnwwfHx8fDE3NTg4Njk4Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dramatic sky"
+    }
+  ]
 }
